@@ -4,7 +4,10 @@
   "description": "Build forms people actually finish - exit surveys, video testimonials, quizzes, one-way interviews and more - with research-backed skills and the Clipform connector.",
   "author": { "name": "Clipform", "url": "https://www.clipform.io" },
   "homepage": "https://www.clipform.io",
-  "privacyPolicyUrl": "https://www.clipform.io/privacy",
+  "privacyPolicyUrl": "https://www.clipform.io/privacy/",
+  "termsOfServiceUrl": "https://www.clipform.io/terms/",
+  "supportUrl": "https://www.clipform.io/contact/",
+  "documentationUrl": "https://www.clipform.io/docs/api/mcp/",
   "repository": "https://github.com/Clipform/claude-skills",
   "license": "MIT",
   "keywords": ["forms", "surveys", "quiz", "video testimonials", "video interviews", "feedback", "clipform"]

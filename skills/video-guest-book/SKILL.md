@@ -34,7 +34,7 @@ This needs the Clipform connector. In Claude Code and Cursor it comes with this 
 2. Call `clipform_get_workflow` with `type: "interview"`, `purpose: "guest book messages"` and `response_format: "all"`.
 3. Build it with `clipform_create_form`: a short welcome, one open message step showing two or three prompts from rule 2 and allowing video, voice and text, an optional photo step, a contact details step asking for first name only, then an end screen thanking them.
 4. Call `clipform_get_share_code` and give them the link. Tell them to turn it into a QR code for every table card and to email it to guests who could not attend.
-5. After the event, use `clipform_get_responses` to watch the messages one by one, and remind them to download and back up the videos in two places.
+5. After the event, send them to the responses link from `clipform_get_form` to watch the messages one by one (the tools show video and voice answers as placeholders), and remind them to download and back up the videos in two places.
 
 ## Read more
 

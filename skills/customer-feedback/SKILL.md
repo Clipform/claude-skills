@@ -34,7 +34,7 @@ This needs the Clipform connector. In Claude Code and Cursor it comes with this 
 2. Call `clipform_get_workflow` with `type: "survey"` and `topic` set from the answer, for example "post-purchase feedback" or "event feedback".
 3. Build it with `clipform_create_form`: one tap question first (a single-choice score from 1 to 5 or 0 to 10, or "Really well / It was fine / Not great"), then the open why with video, voice and text allowed, then an end screen. Add the branch from rule 7 with `clipform_set_logic`.
 4. Call `clipform_get_share_code`. After a purchase, put the link in the order confirmation email; at an event, put it on the closing slide as a QR code.
-5. When answers come in, use `clipform_get_results` for themes and quotes, and `clipform_get_responses` to watch the videos where tone changes the meaning. Reply to low scores fast, and tell customers what you changed.
+5. When answers come in, use `clipform_get_results` for themes and quotes and `clipform_get_responses` for typed answers. Both show video and voice answers as placeholders, so send the user to the responses link from `clipform_get_form` to watch the ones where tone changes the meaning. Reply to low scores fast, and tell customers what you changed.
 
 ## Read more
 

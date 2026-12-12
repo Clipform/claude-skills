@@ -35,7 +35,7 @@ This needs the Clipform connector. In Claude Code and Cursor it comes with this 
 2. Call `clipform_get_workflow` with `type: "application"` and `role` set from the answer.
 3. Build it with `clipform_create_form`: a contact details step, then for casting a role choice, a yes/no on the dates and a photo step for the headshot, then the 4-6 questions as open answers, one per screen. Put the brief from rule 4 in the prompt. Allow video, voice and text for a job screen; video for an audition.
 4. Call `clipform_get_share_code` and give them the link for the job ad or casting call.
-5. When answers come in, use `clipform_get_responses` to watch each person's videos and `clipform_get_results` for the overview. It is a filter, not a verdict: a person decides who gets a live call.
+5. When answers come in, use `clipform_get_results` for the overview. It and `clipform_get_responses` show video answers as placeholders, so send the user to the responses link from `clipform_get_form` to watch each person's videos. It is a filter, not a verdict: a person decides who gets a live call.
 
 ## Read more
 

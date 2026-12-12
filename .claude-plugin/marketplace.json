@@ -1,0 +1,15 @@
+{
+  "name": "clipform",
+  "description": "Clipform skills and connector: build forms people actually finish.",
+  "owner": {
+    "name": "Clipform",
+    "url": "https://www.clipform.io"
+  },
+  "plugins": [
+    {
+      "name": "clipform",
+      "source": "./",
+      "description": "Build forms people actually finish, with research-backed skills and the Clipform connector."
+    }
+  ]
+}

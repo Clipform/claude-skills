@@ -1,0 +1,10 @@
+{
+  "name": "clipform",
+  "version": "0.1.0",
+  "description": "Build forms people actually finish - exit surveys, video testimonials, quizzes, one-way interviews and more - with research-backed skills and the Clipform connector.",
+  "author": { "name": "Clipform", "url": "https://www.clipform.io" },
+  "homepage": "https://www.clipform.io",
+  "repository": "https://github.com/Clipform/clipform-plugin",
+  "license": "MIT",
+  "keywords": ["forms", "surveys", "quiz", "video testimonials", "video interviews", "feedback", "clipform"]
+}

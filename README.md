@@ -52,6 +52,12 @@ Each skill knows how a good exit survey, testimonial request or quiz is put toge
 /plugin install clipform@clipform
 ```
 
+**Any agent** - Codex, Cursor, Gemini CLI, Claude Code and more, with the open [skills CLI](https://skills.sh):
+
+```
+npx skills add Clipform/claude-skills
+```
+
 **Cursor** - add this repo as a plugin.
 
 **Codex** - copy the skills into `~/.agents/skills`, or into `.agents/skills` in a project ([Codex skills](https://developers.openai.com/codex/skills)):

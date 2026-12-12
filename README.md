@@ -1,10 +1,25 @@
-# Clipform Claude Skills
+<p align="center">
+  <img src="https://www.clipform.io/logo.svg" alt="" width="56">
+</p>
 
-**Build forms people actually finish - just ask your agent.**
+<h1 align="center">Clipform Claude Skills</h1>
 
-Claude skills and a Claude Code plugin for exit surveys, video testimonials, quizzes, one-way video interviews and more. They follow the open Agent Skills format, so they also work in Cursor and any agent that reads `SKILL.md`.
+<p align="center">
+  <b>Build forms people actually finish - just ask your agent.</b>
+</p>
 
-Skills that know how a good exit survey, testimonial request or quiz is put together, and why. Every rule comes from research we cite in our guides. The Clipform connector then builds the form, gives you a link to share and reads back what people said. Respondents answer on their phone by video, voice or text, with no app to install.
+<p align="center">
+  Research-backed skills for exit surveys, video testimonials, quizzes, one-way video interviews and more.<br>
+  For Claude Code, Claude, Codex, ChatGPT, Cursor and any agent that reads <code>SKILL.md</code>.
+</p>
+
+<p align="center">
+  <a href="#install"><img src="https://img.shields.io/badge/Claude_Code-plugin-D97757" alt="Claude Code plugin"></a>
+  <a href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"><img src="https://img.shields.io/badge/Agent_Skills-open_format-222222" alt="Agent Skills format"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3B82F6" alt="MIT license"></a>
+</p>
+
+Each skill knows how a good exit survey, testimonial request or quiz is put together, and why. Every rule comes with the research behind it. The Clipform connector then builds the form, gives you a link to share and reads back what people said. Respondents answer on their phone by video, voice or text, with no app to install.
 
 ## Skills
 
@@ -18,12 +33,56 @@ Skills that know how a good exit survey, testimonial request or quiz is put toge
 | [suggestion-box](skills/suggestion-box/SKILL.md) | An anonymous suggestion box people trust | [Suggestion box ideas](https://www.clipform.io/blog/suggestion-box-ideas/) |
 | [video-guest-book](skills/video-guest-book/SKILL.md) | Video messages from wedding or party guests | [Video guest book](https://www.clipform.io/blog/video-guest-book/) |
 
+## Try asking
+
+- "Why are my people quitting? Set up an exit survey for leavers."
+- "I need video testimonials from my happy customers for the homepage."
+- "Make me a lead quiz that tells people which of my three plans fits them."
+- "I need to screen 200 applicants for a sales role without booking calls."
+- "How do I find out what nearly stopped people buying?"
+- "Set up an anonymous suggestion box for my team."
+- "I want a video guest book with a QR code for our wedding tables."
+
 ## Install
 
-- **Claude Code:** `/plugin marketplace add Clipform/claude-skills`, then `/plugin install clipform@clipform`
-- **Cursor:** add this repo as a plugin.
-- **Claude or ChatGPT:** add Clipform from the [Claude directory](https://claude.ai/directory/clipform) or the [ChatGPT app directory](https://chatgpt.com/plugins/plugin_asdk_app_6a43bf2f9c408191848ba04d13a3b40d). The skills also work on their own: copy a `skills/<name>` folder into any agent that reads `SKILL.md`.
+**Claude Code** - all 7 skills plus the Clipform connector:
 
-Sign in with a free Clipform account the first time you build something.
+```
+/plugin marketplace add Clipform/claude-skills
+/plugin install clipform@clipform
+```
 
-[Docs](https://www.clipform.io/docs) · [clipform.io](https://www.clipform.io)
+**Cursor** - add this repo as a plugin.
+
+**Codex** - copy the skills into `~/.agents/skills`, or into `.agents/skills` in a project ([Codex skills](https://developers.openai.com/codex/skills)):
+
+```
+git clone https://github.com/Clipform/claude-skills
+cp -r claude-skills/skills/* ~/.agents/skills/
+```
+
+**Claude and ChatGPT** - zip a skill's folder (for example `skills/exit-survey`) and upload it: [skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Then add the Clipform connector so your agent can build the form:
+
+<p align="center">
+  <a href="https://claude.ai/directory/clipform"><img src="https://www.clipform.io/images/readme/add-to-claude.png" alt="Add to Claude" height="56"></a>
+  &nbsp;
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6a43bf2f9c408191848ba04d13a3b40d"><img src="https://www.clipform.io/images/readme/get-it-in-chatgpt.png" alt="Get it in ChatGPT" height="56"></a>
+</p>
+
+In Codex or any other MCP client, connect `https://mcp.clipform.io/forms` ([setup](https://www.clipform.io/docs/api/mcp/)). Sign in with a free Clipform account the first time you build something.
+
+## What your respondents see
+
+<p align="center">
+  <img src="https://www.clipform.io/images/readme/phones.png" alt="Three live Clipform forms on a phone: a video review request, a quiz with answers over a map, and a question that can be answered by typing, audio or video" width="720">
+</p>
+
+## Inside each skill
+
+- **When to use it** - in the words people actually type, and when another skill fits better.
+- **Rules, and why** - seven rules, each with its reason and a cited source.
+- **Build it with Clipform** - the steps your agent follows to build, share and read back the form.
+
+<p align="center">
+  <a href="https://www.clipform.io/templates/">Templates</a> · <a href="https://www.clipform.io/docs/api/mcp/">Docs</a> · <a href="https://www.clipform.io">clipform.io</a>
+</p>

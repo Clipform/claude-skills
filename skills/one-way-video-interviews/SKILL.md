@@ -29,7 +29,7 @@ Screen candidates or collect audition tapes without booking a single call, and c
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: is it a job screen or a casting call, and what role is it for?
 2. Call `clipform_get_workflow` with `type: "application"` and `role` set from the answer.

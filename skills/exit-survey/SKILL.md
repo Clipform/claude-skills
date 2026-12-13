@@ -28,7 +28,7 @@ Find out why people leave, in their own words, while there is still time to fix 
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: is it for staff or customers, and anonymous or confidential?
 2. Call `clipform_get_workflow` with `type: "survey"`, `topic: "exit survey"` and `anonymous` set from the answer.

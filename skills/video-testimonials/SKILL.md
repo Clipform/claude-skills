@@ -28,7 +28,7 @@ Get real customers telling their story on camera, in their own words, without bo
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: what do they sell and to whom, and where will the clips go (homepage, ads, sales pages)?
 2. Call `clipform_get_workflow` with `type: "testimonial"` and `use_case` set from the answer.

@@ -28,7 +28,7 @@ Give your team a safe, always-open place to say what would make work better, and
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: what is the first prompt (or which area: culture, processes, management, perks, customers), and should people be able to ask for a reply?
 2. Call `clipform_get_workflow` with `type: "survey"`, `topic: "suggestion box"` and `anonymous: true`.

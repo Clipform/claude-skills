@@ -28,7 +28,7 @@ Capture the faces and voices of the people who were there, recorded from their s
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: what is the event, and whose names should the guest book use (for example "Sarah & James")?
 2. Call `clipform_get_workflow` with `type: "interview"`, `purpose: "guest book messages"` and `response_format: "all"`.

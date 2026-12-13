@@ -29,7 +29,7 @@ Draft a quiz from a prompt, then shape it so people reach the last question and 
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: is it a knowledge quiz or a lead quiz, and what is the topic (for a lead quiz, the 3-5 results)?
 2. Call `clipform_get_workflow` with `type: "quiz"`, `topic` and `question_count`. For a lead quiz add `variant: "personality"` and `categories` set to the results, comma separated. That workflow ends on one end screen because Clipform cannot add up answers across questions yet; step 3 adds the per-result endings.

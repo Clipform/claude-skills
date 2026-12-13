@@ -75,7 +75,7 @@ cp -r claude-skills/skills/* ~/.agents/skills/
   <a href="https://chatgpt.com/plugins/plugin_asdk_app_6a43bf2f9c408191848ba04d13a3b40d"><img src="https://www.clipform.io/images/readme/get-it-in-chatgpt.png" alt="Get it in ChatGPT" height="56"></a>
 </p>
 
-In Codex or any other MCP client, connect `https://mcp.clipform.io/forms` ([setup](https://www.clipform.io/docs/api/mcp/)). Sign in with a free Clipform account the first time you build something.
+In OpenClaw, Codex or any other MCP client, connect `https://mcp.clipform.io/forms` ([setup](https://www.clipform.io/docs/api/mcp/)). Sign in with a free Clipform account the first time you build something.
 
 ## What your respondents see
 

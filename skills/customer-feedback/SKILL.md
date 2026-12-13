@@ -28,7 +28,7 @@ Hear what customers really think after they buy or attend, in their own words, w
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
 
 1. Ask at most two things: is it after a purchase, an event or something else, and what is the product or event?
 2. Call `clipform_get_workflow` with `type: "survey"` and `topic` set from the answer, for example "post-purchase feedback" or "event feedback".

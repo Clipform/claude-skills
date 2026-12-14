@@ -4,7 +4,6 @@ description: Build a digital suggestion box or anonymous team feedback form that
 license: MIT
 metadata:
   topic: suggestion-box
-  guide: https://www.clipform.io/blog/suggestion-box-ideas/
 ---
 
 # Suggestion box
@@ -13,8 +12,8 @@ Give your team a safe, always-open place to say what would make work better, and
 
 ## Why it is worth doing
 
-- Only 20% of employees worldwide were engaged at work in 2025, down from 21% the year before ([Gallup, 2026](https://www.gallup.com/workplace/697904/state-of-the-global-workplace.aspx)). When people do not feel heard, they stop talking.
-- 43% of US workers who stayed silent about misconduct feared it could cost them their job ([IBE, 2024](https://ibe.org.uk/ethicsatwork2024.html)). A channel that is truly anonymous is how you hear what they will not say to your face.
+- Only 20% of employees worldwide were engaged at work in 2025, down from 21% the year before (Gallup, 2026). When people do not feel heard, they stop talking.
+- 43% of US workers who stayed silent about misconduct feared it could cost them their job (IBE, 2024). A channel that is truly anonymous is how you hear what they will not say to your face.
 
 ## Rules, and why
 
@@ -28,15 +27,10 @@ Give your team a safe, always-open place to say what would make work better, and
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin; in Claude or ChatGPT, add Clipform from the directory.
 
 1. Ask at most two things: what is the first prompt (or which area: culture, processes, management, perks, customers), and should people be able to ask for a reply?
-2. Call `clipform_get_workflow` with `type: "survey"`, `topic: "suggestion box"` and `anonymous: true`.
+2. Call `clipform_get_workflow` with `skill: "suggestion-box"`, `type: "survey"`, `topic: "suggestion box"` and `anonymous: true`. Offer the guide and template links it returns.
 3. Build it with `clipform_create_form`: an opening screen saying what is and is not collected, a category choice, then the prompt as an open answer with text first and voice and video optional. If replies are wanted, add a "Want us to follow up?" choice and use `clipform_set_logic` so only a yes leads to a contact details step. End on a screen that says when you review and where updates are posted.
 4. Call `clipform_get_share_code` and give them one link for everyone. Suggest pinning it in the team chat and putting a QR code to it in the break room.
 5. Every two weeks, use `clipform_get_results` to pull out the themes. Report themes, never individual answers. Swap in the next prompt with `clipform_update_node`.
-
-## Read more
-
-- The full guide, with 26 prompts in six categories: [26 Suggestion Box Ideas and Questions for Work](https://www.clipform.io/blog/suggestion-box-ideas/)
-- What breaks anonymity and how to fix it: [Anonymous Feedback Forms: Keep Replies Private](https://www.clipform.io/blog/anonymous-feedback-form/)

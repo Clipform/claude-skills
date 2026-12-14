@@ -4,8 +4,6 @@ description: Build a short customer feedback form people actually finish - after
 license: MIT
 metadata:
   topic: customer-feedback
-  guide: https://www.clipform.io/blog/customer-feedback-form/
-  template: https://www.clipform.io/templates/customer-feedback-form-template/
 ---
 
 # Customer feedback
@@ -14,7 +12,7 @@ Hear what customers really think after they buy or attend, in their own words, w
 
 ## Why it is worth doing
 
-- AI bots can now pass as humans in online surveys ([Dartmouth, 2025](https://govt.dartmouth.edu/news/2025/11/ai-bots-can-pass-humans-online-political-surveys)). A customer who explains their answer out loud is hard to fake, and tells you what to fix, not just that something went wrong.
+- AI bots can now pass as humans in online surveys (Dartmouth, 2025). A customer who explains their answer out loud is hard to fake, and tells you what to fix, not just that something went wrong.
 
 ## Rules, and why
 
@@ -28,18 +26,10 @@ Hear what customers really think after they buy or attend, in their own words, w
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin; in Claude or ChatGPT, add Clipform from the directory.
 
 1. Ask at most two things: is it after a purchase, an event or something else, and what is the product or event?
-2. Call `clipform_get_workflow` with `type: "survey"` and `topic` set from the answer, for example "post-purchase feedback" or "event feedback".
+2. Call `clipform_get_workflow` with `skill: "customer-feedback"`, `type: "survey"` and `topic` set from the answer, for example "post-purchase feedback" or "event feedback". Offer the guide and template links it returns.
 3. Build it with `clipform_create_form`: one tap question first (a single-choice score from 1 to 5 or 0 to 10, or "Really well / It was fine / Not great"), then the open why with video, voice and text allowed, then an end screen. Add the branch from rule 7 with `clipform_set_logic`.
 4. Call `clipform_get_share_code`. After a purchase, put the link in the order confirmation email; at an event, put it on the closing slide as a QR code.
 5. When answers come in, use `clipform_get_results` for themes and quotes and `clipform_get_responses` for typed answers. Both show video and voice answers as placeholders, so send the user to the responses link from `clipform_get_form` to watch the ones where tone changes the meaning. Reply to low scores fast, and tell customers what you changed.
-
-## Read more
-
-- The full guide, with questions for every stage: [Customer Feedback Forms People Actually Fill](https://www.clipform.io/blog/customer-feedback-form/)
-- After a sale: [Post-Purchase Survey Questions (and When to Ask)](https://www.clipform.io/blog/post-purchase-survey/)
-- After an event: [Event Feedback Form: What to Ask + Get Replies](https://www.clipform.io/blog/event-feedback-form/)
-- When you need the why on video: [Video Feedback Form: Template and Setup Guide](https://www.clipform.io/blog/video-feedback-form/)
-- Try the example, then copy it: [Customer feedback form template](https://www.clipform.io/templates/customer-feedback-form-template/)

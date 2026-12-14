@@ -4,7 +4,6 @@ description: Build a video testimonial form that gets happy customers telling th
 license: MIT
 metadata:
   topic: video-testimonials
-  guide: https://www.clipform.io/blog/collect-video-testimonials/
 ---
 
 # Video testimonials
@@ -13,8 +12,8 @@ Get real customers telling their story on camera, in their own words, without bo
 
 ## Why it is worth doing
 
-- 85% of people say watching a video has convinced them to buy a product or service ([Wyzowl, 2026](https://www.wyzowl.com/video-marketing-statistics/)). A face and a voice carry trust that a written quote does not.
-- 57% of video marketers make testimonial videos ([Wyzowl, 2026](https://www.wyzowl.com/video-marketing-statistics/)). The ones that stand out are specific and real, which comes down to the questions you ask.
+- 85% of people say watching a video has convinced them to buy a product or service (Wyzowl, 2026). A face and a voice carry trust that a written quote does not.
+- 57% of video marketers make testimonial videos (Wyzowl, 2026). The ones that stand out are specific and real, which comes down to the questions you ask.
 
 ## Rules, and why
 
@@ -28,16 +27,10 @@ Get real customers telling their story on camera, in their own words, without bo
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin; in Claude or ChatGPT, add Clipform from the directory.
 
 1. Ask at most two things: what do they sell and to whom, and where will the clips go (homepage, ads, sales pages)?
-2. Call `clipform_get_workflow` with `type: "testimonial"` and `use_case` set from the answer.
+2. Call `clipform_get_workflow` with `skill: "video-testimonials"`, `type: "testimonial"` and `use_case` set from the answer. Offer the guide and template links it returns.
 3. Build it with `clipform_create_form`: four to six open questions in the order from rule 4, each allowing video, voice and text. End with a contact details step that includes a consent item asking for their OK to publish, then an end screen thanking them.
 4. Call `clipform_get_share_code` and give them the link, plus a short personal ask they can send that names the customer's result, the number of questions and how long it takes.
 5. When answers come in, use `clipform_get_results` for the counts and common themes and `clipform_get_responses` for typed answers. Video and voice answers are hidden from both, so send the user to the responses link from `clipform_get_form` to watch them and pick the clips.
-
-## Read more
-
-- The full process, from first ask to finished clip: [How to Collect Video Testimonials](https://www.clipform.io/blog/collect-video-testimonials/)
-- 20 questions grouped by the story they draw out: [Video Testimonial Questions: 20 to Ask Customers](https://www.clipform.io/blog/video-testimonial-questions/)
-- Seven formats that work and where each goes: [7 Video Testimonial Examples That Work (2026)](https://www.clipform.io/blog/video-testimonial-examples/)

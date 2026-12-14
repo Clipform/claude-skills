@@ -2,8 +2,7 @@
   "name": "clipform",
   "description": "Clipform skills and connector: build forms people actually finish.",
   "owner": {
-    "name": "Clipform",
-    "url": "https://www.clipform.io"
+    "name": "Clipform"
   },
   "plugins": [
     {

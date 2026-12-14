@@ -4,8 +4,6 @@ description: Build an exit survey that finds out why people really leave - staff
 license: MIT
 metadata:
   topic: exit-survey
-  guide: https://www.clipform.io/blog/exit-survey-questions/
-  template: https://www.clipform.io/templates/exit-survey/
 ---
 
 # Exit survey
@@ -14,7 +12,7 @@ Find out why people leave, in their own words, while there is still time to fix 
 
 ## Why it is worth doing
 
-- 42% of employees who quit say their manager or company could have done something to keep them, and 45% say no leader talked to them about their job in the three months before they left ([Gallup, 2024](https://www.gallup.com/workplace/646538/employee-turnover-preventable-often-ignored.aspx)). An exit survey is how you hear the reasons you missed.
+- 42% of employees who quit say their manager or company could have done something to keep them, and 45% say no leader talked to them about their job in the three months before they left (Gallup, 2024). An exit survey is how you hear the reasons you missed.
 
 ## Rules, and why
 
@@ -28,16 +26,10 @@ Find out why people leave, in their own words, while there is still time to fix 
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin; in Claude or ChatGPT, add Clipform from the directory.
 
 1. Ask at most two things: is it for staff or customers, and anonymous or confidential?
-2. Call `clipform_get_workflow` with `type: "survey"`, `topic: "exit survey"` and `anonymous` set from the answer.
+2. Call `clipform_get_workflow` with `skill: "exit-survey"`, `type: "survey"`, `topic: "exit survey"` and `anonymous` set from the answer. Offer the guide and template links it returns.
 3. Build it with `clipform_create_form`, using the order in rule 4. Make most questions open answers with video, voice and text all allowed.
 4. Call `clipform_get_share_code` and give them the link.
 5. When answers come in, use `clipform_get_results` to pull out the themes. Report themes and quotes, not names.
-
-## Read more
-
-- The full guide, with 10 questions in order: [Exit survey questions: why people really leave](https://www.clipform.io/blog/exit-survey-questions/)
-- For a live conversation instead: [Exit interview questions](https://www.clipform.io/blog/exit-interview-questions/)
-- Try the example, then copy it: [Exit survey template](https://www.clipform.io/templates/exit-survey/)

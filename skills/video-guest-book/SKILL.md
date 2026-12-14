@@ -4,7 +4,6 @@ description: Build a video guest book where guests at a wedding, party or event 
 license: MIT
 metadata:
   topic: video-guest-book
-  guide: https://www.clipform.io/blog/video-guest-book/
 ---
 
 # Video guest book
@@ -13,8 +12,8 @@ Capture the faces and voices of the people who were there, recorded from their s
 
 ## Why it is worth doing
 
-- The average US wedding has 116 guests ([The Knot, 2025](https://www.theknotww.com/press-releases/weddings-shine-bright-in-2025-the-knot-study-reveals-couples-prioritize-celebration-joy-and-connection-amid-socioeconomic-instability/)). A paper book by the door gets signed by a few early arrivals; a link on everyone's phone is open to all of them, all night.
-- A phone-based video guest book typically costs $7 to $99, against $599 to $1,490+ for a rented kiosk ([The Knot](https://www.theknot.com/content/video-guest-book)). Phones also let everyone record at once, with no queue.
+- The average US wedding has 116 guests (The Knot, 2025). A paper book by the door gets signed by a few early arrivals; a link on everyone's phone is open to all of them, all night.
+- A phone-based video guest book typically costs 7 to 99 US dollars, against 599 to 1,490 or more US dollars for a rented kiosk (The Knot). Phones also let everyone record at once, with no queue.
 
 ## Rules, and why
 
@@ -28,15 +27,10 @@ Capture the faces and voices of the people who were there, recorded from their s
 
 ## Build it with Clipform
 
-This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin. In Claude or ChatGPT, add Clipform from the directory first. In OpenClaw, run `openclaw mcp add clipform --url https://mcp.clipform.io/forms --transport streamable-http --auth oauth`, then `openclaw mcp login clipform`. In any other MCP client, connect `https://mcp.clipform.io/forms`.
+This needs the Clipform connector. In Claude Code and Cursor it comes with this plugin; in Claude or ChatGPT, add Clipform from the directory.
 
 1. Ask at most two things: what is the event, and whose names should the guest book use (for example "Sarah & James")?
-2. Call `clipform_get_workflow` with `type: "interview"`, `purpose: "guest book messages"` and `response_format: "all"`.
+2. Call `clipform_get_workflow` with `skill: "video-guest-book"`, `type: "interview"`, `purpose: "guest book messages"` and `response_format: "all"`. Offer the guide and template links it returns.
 3. Build it with `clipform_create_form`: a short welcome, one open message step showing two or three prompts from rule 2 and allowing video, voice and text, an optional photo step, a contact details step asking for first name only, then an end screen thanking them.
 4. Call `clipform_get_share_code` and give them the link. Tell them to turn it into a QR code for every table card and to email it to guests who could not attend.
-5. After the event, send them to the responses link from `clipform_get_form` to watch the messages one by one (the tools show video and voice answers as placeholders), and remind them to download and back up the videos in two places.
-
-## Read more
-
-- The full guide to setting one up for a wedding: [Video Guest Book: Set One Up for Your Wedding](https://www.clipform.io/blog/video-guest-book/)
-- Mixing video, photos and written notes, and events beyond weddings: [Digital Guest Book: Set One Up for Your Event](https://www.clipform.io/blog/digital-guest-book/)
+5. After the event, send them to the responses link from `clipform_get_form` to watch the messages one by one (the tools show video and voice answers as placeholders), and remind them to save and back up the videos in two places.

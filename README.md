@@ -62,6 +62,16 @@ Each skill knows how a good exit survey, testimonial request or quiz is put toge
 
 In any other MCP client, connect `https://mcp.clipform.io/forms` ([setup](https://www.clipform.io/docs/api/mcp/)). Sign in with a free Clipform account the first time you build something.
 
+## What the connector can do
+
+The plugin brings the Clipform connector. As well as reading your forms and responses, its tools can change things in your Clipform account:
+
+- **Publish** - make a form live at its share link, or take it offline. Edits reach respondents only once the form is published again.
+- **Change** - edit forms, questions, branching, media and look; set up share links, link variables and website embeds; add or remove a custom domain.
+- **Delete** - delete a form (it goes to the trash and can be restored from the dashboard), a question, a question's media, an embed or a share link.
+- **Payments** - add a payment step to a form, which charges respondents through the payment account you connected in Clipform.
+- **Generate media** - make narration and render videos for questions, which uses your plan's allowance.
+
 ## What your respondents see
 
 <p align="center">

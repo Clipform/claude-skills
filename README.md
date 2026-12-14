@@ -45,27 +45,13 @@ Each skill knows how a good exit survey, testimonial request or quiz is put toge
 
 ## Install
 
-**Claude Code** - all 7 skills plus the Clipform connector:
+**Claude Code** - all 7 skills plus the Clipform connector. Open the plugin menu, add the `Clipform/claude-skills` marketplace and install the `clipform` plugin.
 
-```
-/plugin marketplace add Clipform/claude-skills
-/plugin install clipform@clipform
-```
-
-**Any agent** - Codex, Cursor, Gemini CLI, Claude Code and more, with the open [skills CLI](https://skills.sh):
-
-```
-npx skills add Clipform/claude-skills
-```
+**Any agent** - Codex, Cursor, Gemini CLI, Claude Code and more: add `Clipform/claude-skills` with the open [skills CLI](https://skills.sh).
 
 **Cursor** - add this repo as a plugin.
 
-**Codex** - copy the skills into `~/.agents/skills`, or into `.agents/skills` in a project ([Codex skills](https://developers.openai.com/codex/skills)):
-
-```
-git clone https://github.com/Clipform/claude-skills
-cp -r claude-skills/skills/* ~/.agents/skills/
-```
+**Codex** - download this repo and copy the folders inside `skills` into your Codex skills folder, for you or for one project ([Codex skills](https://developers.openai.com/codex/skills)).
 
 **Claude and ChatGPT** - zip a skill's folder (for example `skills/exit-survey`) and upload it: [skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Then add the Clipform connector so your agent can build the form:
 
